@@ -1,0 +1,31 @@
+# Priscila Chávez
+
+> Priscila Chávez is a Frontend Engineer from El Salvador with 5+ years of experience building web applications. She focuses on maintainable solutions, clear architecture, automated test suites and attention to user experience detail. She works with TypeScript, React, Next.js, Tailwind CSS and Vitest.
+
+Base URL: https://prisci.me/
+
+## Portfolio
+
+- [Portfolio (English)](https://prisci.me/): About, featured projects, professional experience, skills, verifiable credentials and contact information.
+- [Portfolio (Spanish)](https://prisci.me/es/): The same portfolio in Spanish.
+
+## Featured work
+
+- Citizen Passports and Procedures Portal: a citizen-facing issuance portal with multi-step forms and webcam document capture.
+- Regional Commercial Portal and Branch Locator: a multi-country commercial platform with SSR and normalized cache state.
+- Media Catalog Website Templates: a set of reusable website templates for a media catalog.
+- Mobile development with React Native, including a citizen reporting app and an investment, budgeting and savings app.
+
+## Profile
+
+- [GitHub](https://github.com/Priscila9623): Open source work and repositories.
+- [LinkedIn](https://www.linkedin.com/in/prisci99/): Professional experience, credentials and recognitions.
+
+## Experience
+
+- Elaniin, Frontend Developer (Nov 2020 – Jul 2026): frontend architecture for commercial and citizen platforms, SSR with Next.js, dynamic multi-step form systems and automated test suites with Vitest and TanStack Query.
+- i-Strategies, Junior Frontend Developer (Nov 2019 – May 2020): administrative and operational web interfaces built from Figma specifications, async CRUD workflows and Firebase synchronization.
+
+## Education
+
+- ITCA-FEPADE, Computer Systems Technician (2018 – 2019).

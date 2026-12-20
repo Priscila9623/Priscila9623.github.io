@@ -1,0 +1,25 @@
+{
+  "name": "Priscila Chávez",
+  "short_name": "Prisci",
+  "description": "Portfolio of Priscila Chávez, Frontend Engineer from El Salvador.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#190a12",
+  "theme_color": "#fb64b6",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
